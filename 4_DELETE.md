@@ -44,6 +44,11 @@ pk.DELETE(pk.Table("users")).WHERE(pk.Eq("users.id"), 1)
 
 としている。WHEREメソッドの引数に関してはSELECT文と同じになっている。
 
+### 未対応事項に関して
+
+SELECT文を使った対象抽出に関しては現時点では未対応です。
+今後の機能追加として対応予定です。
+
 ## Truncate
 
 TRUNCATE文の基本宣言は以下のようになっている。
